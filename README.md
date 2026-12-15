@@ -1,5 +1,11 @@
 # Restro Mini Project
 
+> A Spring Boot REST API for restaurant operations, authentication, and feedback workflows.
+
+**[GitHub Repository](https://github.com/Shevadesuyash/Restro-Mini-Project)** · **Swagger UI:** `/swagger-ui/index.html`
+
+The application is configured for local Docker Compose development and cloud deployment through environment variables. Never commit production database credentials; set `DB_URL`, `DB_USERNAME`, and `DB_PASSWORD` in the deployment environment.
+
 This is a Spring Boot application integrated with PostgreSQL, designed to manage restaurant-related functionalities. The project supports features such as user registration, authentication, feedback management, and password recovery.
 
 ## Project Overview

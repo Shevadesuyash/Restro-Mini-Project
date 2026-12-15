@@ -2,13 +2,13 @@ server:
   port: 8083
 
 spring:
-  applications:
-    name: PROD PROFILE
+  application:
+    name: restro-mini-project
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/postgres
-    username: postgres-db
-    password: 2545
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
     driverClassName: org.postgresql.Driver
   jpa:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
