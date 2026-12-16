@@ -31,7 +31,7 @@ public class RestaurantController {
 
     FeedbackService feedbackService;
 
-    @Value("${spring.applications.name}")
+    @Value("${spring.application.name}")
     private String Environment;
 
     RestaurantController(RestroService restroService, UserService userService, FeedbackService feedbackService) {
