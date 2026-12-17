@@ -78,6 +78,7 @@ public class RestroService {
         Optional<RestroDetails> restaurantDetails = null;
         restaurantDetails = restaurantDetailsRespository.findById(deleteRequest.getId());
         if (restaurantDetails.isPresent()) {
+            feedbackService.deleteRestaurantFeedback(deleteRequest.getId());
             restaurantDetailsRespository.deleteById(deleteRequest.getId());
             log.info("Restrarant is deleted  :   {}", deleteRequest.getId());
             return true;

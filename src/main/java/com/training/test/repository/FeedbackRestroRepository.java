@@ -7,5 +7,7 @@ import org.springframework.stereotype.Repository;
 @Repository
 public interface FeedbackRestroRepository extends JpaRepository<FeedbackRestro, Integer> {
 
+    void deleteByRestroDetails_Id(int restaurantId);
+
 
 }

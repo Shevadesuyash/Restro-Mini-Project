@@ -73,4 +73,8 @@ public class FeedbackService {
     public List<FeedbackSite> getAllFeedbackSite() {
         return feedbackSiteRepository.findAll();
     }
+
+    public void deleteRestaurantFeedback(int restaurantId) {
+        feedbackRestroRepository.deleteByRestroDetails_Id(restaurantId);
+    }
 }
